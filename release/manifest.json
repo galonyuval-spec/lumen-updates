@@ -2,10 +2,13 @@
  "format": 1,
  "updates": [
   {
-   "version": "2026.12.12.1",
+   "version": "2026.12.12.2",
    "base": "2026.12.11.2",
    "date": "2026-12-12",
    "notes": [
+    "פחות זיכרון: Firefox עם פחות תהליכים וסוגר לשוניות ישנות כשהזיכרון נגמר",
+    "מודל ה-AI של העוזר משחרר את הזיכרון אחרי דקה בלי שימוש",
+    "KDE Connect עולה רק כשפותחים את חלון הטלפון",
     "מרכז בקרה כמו ב-Mac: סמל המתגים בפס העליון (Wi-Fi, בלוטות׳, מצב כהה, בהירות, עוצמה)",
     "צילום והקלטת מסך: Win+Shift+5 (וגם Win+Shift+3 ו-Win+Shift+4)",
     "ווידג'טים בשולחן העבודה: שעון, מזג אוויר ולוח שנה",
@@ -15,26 +18,26 @@
     "הצפנת הקבצים במקום והחלפת סיסמה"
    ],
    "layer": {
-    "name": "00-lumen-2026.12.12.1.squashfs",
-    "size": 1032192,
-    "sha256": "566cb201b0058c8f92fb1f2a28b67de350325aaa47e53fe4f6072e3ff7d532d0",
+    "name": "00-lumen-2026.12.12.2.squashfs",
+    "size": 1056768,
+    "sha256": "1e6eb557b878c1e82bbb6fe2829651716ec2479fc16e76a929a137d9c2439817",
     "parts": [
      {
-      "url": "https://github.com/galonyuval-spec/lumen-updates/releases/download/v2026.12.12.1/00-lumen-2026.12.12.1.squashfs.part000",
-      "size": 1032192,
-      "sha256": "566cb201b0058c8f92fb1f2a28b67de350325aaa47e53fe4f6072e3ff7d532d0"
+      "url": "https://github.com/galonyuval-spec/lumen-updates/releases/download/v2026.12.12.2/00-lumen-2026.12.12.2.squashfs.part000",
+      "size": 1056768,
+      "sha256": "1e6eb557b878c1e82bbb6fe2829651716ec2479fc16e76a929a137d9c2439817"
      }
     ]
    },
    "vmlinuz": {
-    "url": "https://github.com/galonyuval-spec/lumen-updates/releases/download/v2026.12.12.1/vmlinuz",
+    "url": "https://github.com/galonyuval-spec/lumen-updates/releases/download/v2026.12.12.2/vmlinuz",
     "size": 12195776,
     "sha256": "1d041a799fbe403db42d6f7f5b446bf8f8ae61266b7884690fab0d84dcb144b0"
    },
    "initrd": {
-    "url": "https://github.com/galonyuval-spec/lumen-updates/releases/download/v2026.12.12.1/initrd.img",
-    "size": 67731218,
-    "sha256": "f52cff8e48486e6fe27c95a4e3e59ebb41c84747ee55a7eb4b48237de10ed477"
+    "url": "https://github.com/galonyuval-spec/lumen-updates/releases/download/v2026.12.12.2/initrd.img",
+    "size": 67730608,
+    "sha256": "e347e2f88de6c11d2e7044bafd03885984ba2a27d1a6ec17c7afb57eb96ffe29"
    }
   }
  ]
