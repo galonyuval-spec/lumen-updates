@@ -2,10 +2,12 @@
  "format": 1,
  "updates": [
   {
-   "version": "2026.12.13.1",
+   "version": "2026.12.13.2",
    "base": "2026.12.12.3",
    "date": "2026-12-13",
    "notes": [
+    "העוזר יכול לחשוב על המחשב החזק שלך: כשהוא דלוק, התשובות מהירות פי 10 ומדויקות יותר, מכל רשת. כשהוא כבוי העוזר חוזר לבד למוח המקומי",
+    "אפליקציה חדשה \"המחשב החזק\": מתחברים פעם אחת לרשת הפרטית (Tailscale) עם אותו חשבון כמו במחשב",
     "מהירות: התוכנות שמשתמשים בהן כל יום (סייר, דפדפן, אופיס, עורך טקסט, מסוף, הגדרות, העוזר) נטענות מראש לזיכרון אחרי הכניסה, כך שהפתיחה הראשונה לא מחכה ל-USB",
     "וידאו (יוטיוב, שיחות וידאו) מפוענח בכרטיס הגרפי של Intel ולא במעבד: פחות חום, פחות רעש, יותר סוללה",
     "המחשב לא קופא יותר כשהזיכרון נגמר: התוכנה הגדולה ביותר (קודם המודל המקומי או לשונית דפדפן) נסגרת במקום",
@@ -16,26 +18,26 @@
     "חלון ההתקנה לא קופץ בכל כניסה אחרי שבוחרים \"להמשיך בלי להתקין\""
    ],
    "layer": {
-    "name": "00-lumen-2026.12.13.1.squashfs",
-    "size": 6012928,
-    "sha256": "28a57f57dac0d1e94b2f3b968b96025c390af884250348df24faffdf2d02498d",
+    "name": "00-lumen-2026.12.13.2.squashfs",
+    "size": 23818240,
+    "sha256": "e10b2f2ac5a0a6dcfe062d4395246fc2122572ac5893a04b4b9a038d0f1f8608",
     "parts": [
      {
-      "url": "https://github.com/galonyuval-spec/lumen-updates/releases/download/v2026.12.13.1/00-lumen-2026.12.13.1.squashfs.part000",
-      "size": 6012928,
-      "sha256": "28a57f57dac0d1e94b2f3b968b96025c390af884250348df24faffdf2d02498d"
+      "url": "https://github.com/galonyuval-spec/lumen-updates/releases/download/v2026.12.13.2/00-lumen-2026.12.13.2.squashfs.part000",
+      "size": 23818240,
+      "sha256": "e10b2f2ac5a0a6dcfe062d4395246fc2122572ac5893a04b4b9a038d0f1f8608"
      }
     ]
    },
    "vmlinuz": {
-    "url": "https://github.com/galonyuval-spec/lumen-updates/releases/download/v2026.12.13.1/vmlinuz",
+    "url": "https://github.com/galonyuval-spec/lumen-updates/releases/download/v2026.12.13.2/vmlinuz",
     "size": 12195776,
     "sha256": "1d041a799fbe403db42d6f7f5b446bf8f8ae61266b7884690fab0d84dcb144b0"
    },
    "initrd": {
-    "url": "https://github.com/galonyuval-spec/lumen-updates/releases/download/v2026.12.13.1/initrd.img",
-    "size": 67730012,
-    "sha256": "448b99abcef92cca4c419635231c85e28bbc8e2a97d05e2ffcc1ad3e35d9c264"
+    "url": "https://github.com/galonyuval-spec/lumen-updates/releases/download/v2026.12.13.2/initrd.img",
+    "size": 67729932,
+    "sha256": "8b122aace91c760c1547d41b49d495db855a0209b2f7bde232ead4f9bccc473d"
    }
   },
   {
